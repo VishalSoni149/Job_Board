@@ -1,0 +1,10 @@
+[
+  {
+    "_id": "1",
+    "name": "Admin User",
+    "email": "admin@jobboard.com",
+    "password": "$2a$10$hxkjJOqLpPnLeebpVFOwxe4ffn7OIdyNhs59GHxPEUU.RFGKNlfPW",
+    "role": "admin",
+    "createdAt": "2025-08-08T12:42:00.763Z"
+  }
+]

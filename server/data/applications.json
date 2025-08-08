@@ -1,0 +1,14 @@
+[
+  {
+    "_id": "1754657835533",
+    "jobId": "1",
+    "name": "Vishal Soni",
+    "email": "vsoni6050@gmail.com",
+    "resumeUrl": "http://localhost:5000/uploads/resume-1754657835515-266770796.pdf",
+    "coverLetter": "for testing perpose",
+    "phone": "+918864067180",
+    "linkedin": "https://google.com",
+    "status": "Pending",
+    "createdAt": "2025-08-08T12:57:15.533Z"
+  }
+]

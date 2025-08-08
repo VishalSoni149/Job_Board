@@ -1,0 +1,59 @@
+[
+  {
+    "_id": "1",
+    "title": "Senior React Developer",
+    "company": "TechCorp Inc.",
+    "location": "San Francisco, CA",
+    "description": "We are looking for a talented Senior React Developer to join our dynamic team. You will be responsible for building scalable web applications and mentoring junior developers.",
+    "requirements": [
+      "React",
+      "JavaScript",
+      "TypeScript",
+      "Node.js",
+      "5+ years experience"
+    ],
+    "salary": "$120,000 - $150,000",
+    "type": "Full-time",
+    "experience": "Senior Level",
+    "isActive": true,
+    "createdAt": "2025-08-08T12:33:13.272Z"
+  },
+  {
+    "_id": "2",
+    "title": "Frontend Developer",
+    "company": "StartupXYZ",
+    "location": "Remote",
+    "description": "Join our fast-growing startup as a Frontend Developer. You will work on cutting-edge web applications and have the opportunity to make a significant impact.",
+    "requirements": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "React",
+      "Vue.js"
+    ],
+    "salary": "$80,000 - $100,000",
+    "type": "Full-time",
+    "experience": "Mid Level",
+    "isActive": true,
+    "createdAt": "2025-08-08T12:33:13.272Z"
+  },
+  {
+    "_id": "3",
+    "title": "Full Stack Developer",
+    "company": "Digital Solutions Ltd.",
+    "location": "New York, NY",
+    "description": "We are seeking a Full Stack Developer to help us build robust web applications. You will work with modern technologies and collaborate with cross-functional teams.",
+    "requirements": [
+      "JavaScript",
+      "Python",
+      "React",
+      "Django",
+      "PostgreSQL"
+    ],
+    "salary": "$90,000 - $120,000",
+    "type": "Full-time",
+    "experience": "Mid Level",
+    "isActive": true,
+    "createdAt": "2025-08-08T12:33:13.272Z"
+  }
+]
